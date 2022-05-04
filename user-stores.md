@@ -1,19 +1,19 @@
- ## User Stories
+### User Stories
 
-* US1 - Cadastro de Usuários
-Como : um usuário;
-Eu quero: me cadastrar no sistema (CIPA).
-Para : inscrever ideias e também poder votar nas ideias dos demais.
+* ## US1 - Cadastro de Usuários
+> Como : um usuário;
+> Eu quero: me cadastrar no sistema (CIPA).
+> Para : inscrever ideias e também poder votar nas ideias dos demais.
            
 Cenário 01 : e-mail inválido.
-             Dado que : o usuário click no campo "e-mail";
-             Quando : não preenchido o campo "e-mail";
-             Então : ele deve receber um alert, "E-mail inválido.
+>     Dado que : o usuário click no campo "e-mail";
+>     Quando : não preenchido o campo "e-mail";
+>     Então : ele deve receber um alert, "E-mail inválido.
 
 Cenário 02 : e-mail em branco.
-             Dado que : o usuário click no campo "e-mail";
-             Quando : não preenchido o campo email;
-             Então: o usuário deverá receber um alert, "obrigatório".
+>     Dado que : o usuário click no campo "e-mail";
+>     Quando : não preenchido o campo email;
+>     Então: o usuário deverá receber um alert, "obrigatório".
 
 Cenário 03 : senha inválida.
              Dado que : o usuário clica no campo " senha";
