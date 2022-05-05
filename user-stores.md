@@ -1,4 +1,6 @@
 
+***
+
 * ##  US1 - Cadastro de Usuários
 1. Como : um usuário;
 1. Eu quero: me cadastrar no sistema (CIPA);
@@ -40,6 +42,8 @@ Cenário 07 : perfil não selecionado.
 >     Então : Ele receberá uma mensagem "obrigatório".
 
 
+***
+
 * ##  US2 - Login.
 1. Como : um usuário;
 1. Eu quero : poder logar no sistema cipa;
@@ -71,6 +75,8 @@ Cenário 04 : senha em branco.
 >       Quando : direcionado a plataforma desejada;
 >       Então : o usuário irá entrar na página Home.
 
+
+***
 
 * ## US3 -  ideias/projetos.
 1. Como : usuário já cadastrado no sistema e estudante;
