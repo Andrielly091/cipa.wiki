@@ -1,7 +1,7 @@
 ## Modelo Entidade/Relacionamento do Banco de dados
 
 * ### Entidade **Pessoa**
->     Atributos : Nome, email, senha, tipo de usuário, foto;
+>     Atributos : Nome, email, senha, tipo de usuário;
 
 * ### Entidade **Instituição**
 >     Atributos : (atributos da entidade pessoa) + Nome da Empresa, vinculo;
