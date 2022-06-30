@@ -18,6 +18,7 @@ Palmares, Pernambuco, 55540000. / 04 de Maio de 2022
 >      🥇 Ricson Santana - Coordenador do Curso de IPI
 >      🥇 Leonardo Lima - Professor.
 >      🥇 Jean Turet - Professor.
+>      🥇 Victor Lira - Professor.
 
 
 * Desenvolvedores
